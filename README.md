@@ -27,7 +27,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 - ✅ 15. 3Sum
 - ✅ 11. Container With Most Water
 
-## 3. Sliding window (1 / 4)
+## 3. Sliding window (2 / 4)
 
 - ✅ 121. Best Time to Buy and Sell Stock
 - ✅ 3. Longest Substring Without Repeating Characters
