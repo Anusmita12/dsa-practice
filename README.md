@@ -2,7 +2,7 @@
 
 This repository contains C++ solutions to the Blind 75, a curated set of LeetCode problems covering the core topics of technical interviews. Solutions are organised by problem-solving pattern, and many include both a brute-force and an optimised approach for comparison.
 
-Each file is named by its LeetCode problem number, title and approach.
+
 
 **Progress:** 15 of 75 problems solved
 
