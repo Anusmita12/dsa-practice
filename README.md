@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 Each file is named by its LeetCode problem number, title and approach.
 
-**Progress:** 15 of 75 problems solved, 1 in progress
+**Progress:** 15 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
@@ -30,7 +30,7 @@ Each file is named by its LeetCode problem number, title and approach.
 ## 3. Sliding window (1 / 4)
 
 - ✅ 121. Best Time to Buy and Sell Stock
-- 🟡 3. Longest Substring Without Repeating Characters
+- ✅ 3. Longest Substring Without Repeating Characters
 - ⬜ 424. Longest Repeating Character Replacement
 - ⬜ 76. Minimum Window Substring
 
