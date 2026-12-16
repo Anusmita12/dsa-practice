@@ -1,3 +1,7 @@
+#include <iostream>
+#include <vector>
+#include <unordered_map>
+using namespace std;
 class Solution {
 public:
     int solve(string &text1, string &text2, int i, int j) {
