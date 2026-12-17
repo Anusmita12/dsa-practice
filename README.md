@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 
 
-**Progress:** 15 of 75 problems solved
+**Progress:** 16 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
@@ -31,7 +31,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 - ✅ 121. Best Time to Buy and Sell Stock
 - ✅ 3. Longest Substring Without Repeating Characters
-- ⬜ 424. Longest Repeating Character Replacement
+- ✅ 424. Longest Repeating Character Replacement
 - ⬜ 76. Minimum Window Substring
 
 ## 4. Stack and binary search (0 / 3)
