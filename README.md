@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 
 
-**Progress:** 18 of 75 problems solved
+**Progress:** 19 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
@@ -34,10 +34,10 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 - ✅ 424. Longest Repeating Character Replacement
 - ✅ 76. Minimum Window Substring
 
-## 4. Stack and binary search (0 / 3)
+## 4. Stack and binary search (2 / 3)
 
 - ✅ 20. Valid Parentheses
-- ⬜ 153. Find Minimum in Rotated Sorted Array
+- ✅ 153. Find Minimum in Rotated Sorted Array
 - ⬜ 33. Search in Rotated Sorted Array
 
 ## 5. Linked list (0 / 6)
