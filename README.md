@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 
 
-**Progress:** 17 of 75 problems solved
+**Progress:** 18 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
@@ -36,7 +36,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 ## 4. Stack and binary search (0 / 3)
 
-- ⬜ 20. Valid Parentheses
+- ✅ 20. Valid Parentheses
 - ⬜ 153. Find Minimum in Rotated Sorted Array
 - ⬜ 33. Search in Rotated Sorted Array
 
