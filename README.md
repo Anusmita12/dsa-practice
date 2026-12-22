@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 
 
-**Progress:** 19 of 75 problems solved
+**Progress:** 20 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
@@ -27,18 +27,18 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 - ✅ 15. 3Sum
 - ✅ 11. Container With Most Water
 
-## 3. Sliding window (2 / 4)
+## 3. Sliding window (4 / 4)
 
 - ✅ 121. Best Time to Buy and Sell Stock
 - ✅ 3. Longest Substring Without Repeating Characters
 - ✅ 424. Longest Repeating Character Replacement
 - ✅ 76. Minimum Window Substring
 
-## 4. Stack and binary search (2 / 3)
+## 4. Stack and binary search (3 / 3)
 
 - ✅ 20. Valid Parentheses
 - ✅ 153. Find Minimum in Rotated Sorted Array
-- ⬜ 33. Search in Rotated Sorted Array
+- ✅ 33. Search in Rotated Sorted Array
 
 ## 5. Linked list (0 / 6)
 
