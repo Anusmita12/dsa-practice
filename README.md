@@ -40,7 +40,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 - ✅ 153. Find Minimum in Rotated Sorted Array
 - ✅ 33. Search in Rotated Sorted Array
 
-## 5. Linked list (0 / 6)
+## 5. Linked list (1 / 6)
 
 - ✅ 206. Reverse Linked List
 - ⬜ 141. Linked List Cycle
