@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 
 
-**Progress:** 20 of 75 problems solved
+**Progress:** 21 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
@@ -42,7 +42,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 ## 5. Linked list (0 / 6)
 
-- ⬜ 206. Reverse Linked List
+- ✅ 206. Reverse Linked List
 - ⬜ 141. Linked List Cycle
 - ⬜ 21. Merge Two Sorted Lists
 - ⬜ 19. Remove Nth Node From End of List
