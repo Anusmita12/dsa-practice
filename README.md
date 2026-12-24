@@ -4,7 +4,7 @@ This repository contains C++ solutions to the Blind 75, a curated set of LeetCod
 
 
 
-**Progress:** 21 of 75 problems solved
+**Progress:** 22 of 75 problems solved
 
 ✅ Solved  🟡 In progress  ⬜ Not yet solved
 
